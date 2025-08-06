@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Primary Models</title>
+</head>
+<body>
+    <h1>Primary Models</h1>
+    <a href="{% url 'primary-create' %}">Create New Primary Model</a>
+    <ul>
+        {% for primary_model in primary_models %}
+            <li><a href="{% url 'primary-detail' primary_model.pk %}">{{ primary_model.name }}</a></li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
